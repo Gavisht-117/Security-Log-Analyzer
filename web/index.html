@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Security Log Analyzer</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <div class="name">Security Log Analyzer</div>
+  <nav class="tabs" role="tablist">
+    <button role="tab" id="tab-scan" aria-selected="true" aria-controls="view-scan">Scan</button>
+    <button role="tab" id="tab-model" aria-selected="false" aria-controls="view-model">Model</button>
+  </nav>
+  <div class="model-tag" id="model-tag">Extra Trees</div>
+</header>
+
+<main>
+  <!-- ============ SCAN ============ -->
+  <section id="view-scan" role="tabpanel" aria-labelledby="tab-scan">
+    <div class="input-area">
+      <label class="drop" id="drop" for="files">
+        <input id="files" type="file" multiple accept=".log,.txt,text/plain">
+        <span class="drop-title">Drop log files here</span>
+        <span class="drop-sub">or click to choose · Apache access, auth.log, syslog · up to 10 MB</span>
+        <span class="drop-files" id="file-status"></span>
+      </label>
+      <div class="paste">
+        <label for="raw-input">Paste lines</label>
+        <textarea id="raw-input" spellcheck="false" placeholder="One log line per row"></textarea>
+      </div>
+    </div>
+    <div class="controls">
+      <div class="seg" role="radiogroup" aria-label="Detection mode">
+        <label><input type="radio" name="mode" value="balanced" checked><span>Balanced</span></label>
+        <label><input type="radio" name="mode" value="sensitive"><span>Sensitive</span></label>
+      </div>
+      <span class="mode-help" id="mode-help">Default thresholds (best F1 on validation data).</span>
+      <div class="spacer"></div>
+      <button id="clear" class="ghost" hidden>Clear files</button>
+      <button id="load-samples" class="ghost">Load samples</button>
+      <button id="predict" class="primary">Scan</button>
+    </div>
+    <details class="options"><summary>Syslog year and timezone</summary>
+      <div class="settings"><label>Year <input id="year" type="number" value="2021" min="1970" max="9999"></label><label>Timezone <input id="timezone" value="+00:00" size="7"></label></div>
+    </details>
+    <p id="run-status" class="status" role="status"></p>
+
+    <div id="results" hidden>
+      <div class="counts" id="counts"></div>
+      <div class="map-wrap">
+        <canvas id="map" height="28" aria-label="Map of the scanned lines coloured by verdict; click to jump"></canvas>
+        <div class="map-legend"><span><i class="dot attack"></i>attack</span><span><i class="dot scan"></i>scan</span><span><i class="dot ok"></i>ok</span></div>
+      </div>
+      <div class="toolbar">
+        <div class="chips" id="chips" role="group" aria-label="Filter by verdict"></div>
+        <input id="search" type="search" placeholder="Search" aria-label="Search lines">
+        <button id="export" class="ghost">Export JSON</button>
+      </div>
+      <div class="viewer">
+        <div class="lines" id="lines" role="listbox" aria-label="Scanned lines"></div>
+        <aside class="detail" id="detail" aria-live="polite"></aside>
+      </div>
+      <div class="pager"><span id="page-info"></span><span><button id="prev" class="ghost">Previous</button><button id="next" class="ghost">Next</button></span></div>
+      <details id="reject-panel" class="options" hidden><summary id="reject-summary"></summary><pre id="rejects"></pre></details>
+    </div>
+  </section>
+
+  <!-- ============ MODEL ============ -->
+  <section id="view-model" role="tabpanel" aria-labelledby="tab-model" hidden>
+    <div class="model-head">
+      <div><h1>Held-out test results</h1><p id="scope" class="muted">Loading…</p></div>
+      <button id="retrain" class="ghost">Retrain</button>
+    </div>
+    <p id="train-status" class="status"></p>
+    <h2 class="stats-title">Test sample (balanced: half attack, half normal lines)</h2>
+    <div class="stats">
+      <div><b id="t-web-p">—</b><span>web precision</span></div>
+      <div><b id="t-web-r">—</b><span>web recall</span></div>
+      <div><b id="t-web-fpr">—</b><span id="t-web-fpr-n">web false alarms</span></div>
+      <div><b id="t-steps">—</b><span>Linux attack steps alerted</span></div>
+    </div>
+    <p class="muted small">Web numbers are model + 404-burst rule on 386 held-out web lines. A Linux attack step counts as alerted when at least one of its lines is flagged. A balanced sample makes precision look higher than on real traffic, where attacks are rare; see below.</p>
+
+    <div id="full-day" hidden>
+      <h2 class="stats-title">Full days of real web traffic</h2>
+      <div class="stats">
+        <div><b id="fd-recall">—</b><span>attacks caught (recall)</span></div>
+        <div><b id="fd-fpr">—</b><span>false-positive rate</span></div>
+        <div><b id="fd-prec">—</b><span>precision against the dataset's labels</span></div>
+        <div><b id="fd-lines">—</b><span id="fd-lines-n">lines scanned</span></div>
+      </div>
+      <p class="muted small" id="fd-note"></p>
+    </div>
+
+    <div class="grid2">
+      <div class="panel">
+        <h2>Per log type</h2>
+        <table><thead><tr><th>Mode</th><th>Log type</th><th>Thr.</th><th>Precision</th><th>Recall</th><th>Missed</th></tr></thead><tbody id="family-rows"></tbody></table>
+        <p class="muted small">Per-line model only. Web directory scans are caught by the 404 rule, not by the model.</p>
+      </div>
+      <div class="panel">
+        <h2>Model comparison</h2>
+        <table><thead><tr><th>Model</th><th>Validation F1</th><th>Test F1</th><th>CV F1</th></tr></thead><tbody id="model-rows"></tbody></table>
+        <p class="muted small">Not significantly different once whole captures are resampled. Extra Trees is used.</p>
+        <p class="muted small" id="tactic-note"></p>
+      </div>
+    </div>
+
+    <div class="grid2 figs" id="figs">
+      <figure class="panel"><img src="/figures/fig_shortcut.png" alt="Attack scores for the same request with a 200 or 404 response, and flip rate per feature set"><figcaption>Same request, different HTTP status: the earlier model changed its answer, the final one does not.</figcaption></figure>
+      <figure class="panel"><img src="/figures/fig_web_system.png" alt="Precision, recall and F1 of model only, scan rule only, and both"><figcaption>Web detection: the model covers payload attacks, the 404 rule covers directory scans.</figcaption></figure>
+    </div>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

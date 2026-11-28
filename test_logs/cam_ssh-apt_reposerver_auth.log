@@ -1,0 +1,144 @@
+Dec 11 13:01:09 atb-repository-image-2025-12-11t12-47-13z sshd[2178]: Received disconnect from 10.110.0.254 port 35540:11: disconnected by user
+Dec 11 13:01:09 atb-repository-image-2025-12-11t12-47-13z sshd[2178]: Disconnected from user ubuntu 10.110.0.254 port 35540
+Dec 11 13:01:09 atb-repository-image-2025-12-11t12-47-13z sshd[2133]: pam_unix(sshd:session): session closed for user ubuntu
+Dec 11 13:01:09 atb-repository-image-2025-12-11t12-47-13z systemd-logind[692]: Session 3 logged out. Waiting for processes to exit.
+Dec 11 13:06:36 atb-repository-image-2025-12-11t12-47-13z sudo: pam_unix(sudo:session): session closed for user root
+Dec 11 13:06:37 atb-repository-image-2025-12-11t12-47-13z systemd-logind[692]: Power key pressed.
+Dec 11 13:06:37 atb-repository-image-2025-12-11t12-47-13z systemd-logind[692]: Powering Off...
+Dec 11 13:06:37 atb-repository-image-2025-12-11t12-47-13z systemd-logind[692]: System is powering down.
+Dec 11 13:06:37 atb-repository-image-2025-12-11t12-47-13z sshd[1273]: pam_unix(sshd:session): session closed for user ubuntu
+Dec 11 13:06:37 atb-repository-image-2025-12-11t12-47-13z sshd[1273]: pam_systemd(sshd:session): Failed to release session: Interrupted system call
+Dec 12 10:15:34 puppet chpasswd[661]: pam_unix(chpasswd:chauthtok): password changed for aecid
+Dec 12 10:15:34 puppet chpasswd[661]: gkr-pam: couldn't update the login keyring password: no old password was entered
+Dec 12 10:15:34 puppet systemd-logind[688]: New seat seat0.
+Dec 12 10:15:34 puppet systemd-logind[688]: Watching system buttons on /dev/input/event0 (Power Button)
+Dec 12 10:15:34 puppet systemd-logind[688]: Watching system buttons on /dev/input/event5 (QEMU QEMU USB Keyboard)
+Dec 12 10:15:34 puppet systemd-logind[688]: Watching system buttons on /dev/input/event1 (AT Translated Set 2 keyboard)
+Dec 12 10:15:35 puppet sshd[912]: Server listening on 0.0.0.0 port 22.
+Dec 12 10:15:35 puppet sshd[912]: Server listening on :: port 22.
+Dec 12 10:15:37 puppet lightdm: pam_unix(lightdm-greeter:session): session opened for user lightdm(uid=118) by (uid=0)
+Dec 12 10:15:37 puppet systemd-logind[688]: New session c1 of user lightdm.
+Dec 12 10:15:38 puppet systemd: pam_unix(systemd-user:session): session opened for user lightdm(uid=118) by (uid=0)
+Dec 12 10:15:38 puppet lightdm: gkr-pam: gnome-keyring-daemon started properly
+Dec 12 10:15:39 puppet lightdm: pam_succeed_if(lightdm:auth): requirement "user ingroup nopasswdlogin" not met by user "ubuntu"
+Dec 12 10:15:43 puppet gnome-keyring-daemon[1505]: The Secret Service was already initialized
+Dec 12 10:15:43 puppet gnome-keyring-daemon[1505]: The SSH agent was already initialized
+Dec 12 10:15:43 puppet gnome-keyring-daemon[1505]: The PKCS#11 component was already initialized
+Dec 12 10:16:03 puppet dbus-daemon[672]: [system] Failed to activate service 'org.bluez': timed out (service_start_timeout=25000ms)
+Dec 12 10:17:01 puppet CRON[3026]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 12 10:17:01 puppet CRON[3026]: pam_unix(cron:session): session closed for user root
+Dec 12 10:26:30 puppet systemd-logind[688]: Watching system buttons on /dev/input/event0 (Power Button)
+Dec 12 10:26:30 puppet systemd-logind[688]: Watching system buttons on /dev/input/event5 (QEMU QEMU USB Keyboard)
+Dec 12 10:26:30 puppet systemd-logind[688]: Watching system buttons on /dev/input/event1 (AT Translated Set 2 keyboard)
+Dec 12 10:28:22 puppet sshd[3566]: Invalid user admin from 192.42.1.174 port 40674
+Dec 12 10:28:22 puppet sshd[3566]: Received disconnect from 192.42.1.174 port 40674:11: Bye Bye [preauth]
+Dec 12 10:28:22 puppet sshd[3566]: Disconnected from invalid user admin 192.42.1.174 port 40674 [preauth]
+Dec 12 10:28:22 puppet sshd[912]: error: beginning MaxStartups throttling
+Dec 12 10:28:22 puppet sshd[912]: drop connection #10 from [192.42.1.174]:40768 on [172.17.100.122]:22 past MaxStartups
+Dec 12 10:28:22 puppet sshd[3568]: Invalid user admin from 192.42.1.174 port 40682
+Dec 12 10:28:22 puppet sshd[3568]: pam_unix(sshd:auth): check pass; user unknown
+Dec 12 10:28:22 puppet sshd[3572]: Invalid user admin from 192.42.1.174 port 40716
+Dec 12 10:28:22 puppet sshd[3568]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.42.1.174 
+Dec 12 10:28:22 puppet sshd[3572]: pam_unix(sshd:auth): check pass; user unknown
+Dec 12 10:28:22 puppet sshd[3572]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.42.1.174 
+Dec 12 10:28:22 puppet sshd[3576]: Invalid user admin from 192.42.1.174 port 40752
+Dec 12 10:28:22 puppet sshd[3575]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.42.1.174  user=root
+Dec 12 10:28:22 puppet sshd[3573]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.42.1.174  user=root
+Dec 12 10:28:22 puppet sshd[3576]: pam_unix(sshd:auth): check pass; user unknown
+Dec 12 10:28:22 puppet sshd[3576]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.42.1.174 
+Dec 12 10:28:22 puppet sshd[3574]: Invalid user admin from 192.42.1.174 port 40744
+Dec 12 10:28:22 puppet sshd[3570]: Invalid user admin from 192.42.1.174 port 40710
+Dec 12 10:28:22 puppet sshd[3569]: Invalid user admin from 192.42.1.174 port 40698
+Dec 12 10:28:22 puppet sshd[3578]: Invalid user admin from 192.42.1.174 port 40778
+Dec 12 10:28:22 puppet sshd[3569]: pam_unix(sshd:auth): check pass; user unknown
+Dec 12 10:28:22 puppet sshd[3569]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.42.1.174 
+Dec 12 10:28:22 puppet sshd[3571]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.42.1.174  user=root
+Dec 12 10:28:22 puppet sshd[3578]: pam_unix(sshd:auth): check pass; user unknown
+Dec 12 10:28:22 puppet sshd[3574]: pam_unix(sshd:auth): check pass; user unknown
+Dec 12 10:28:22 puppet sshd[3578]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.42.1.174 
+Dec 12 10:28:22 puppet sshd[3574]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.42.1.174 
+Dec 12 10:28:22 puppet sshd[3580]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.42.1.174  user=root
+Dec 12 10:28:22 puppet sshd[3570]: pam_unix(sshd:auth): check pass; user unknown
+Dec 12 10:28:22 puppet sshd[3570]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.42.1.174 
+Dec 12 10:28:23 puppet sshd[3581]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.42.1.174  user=john
+Dec 12 10:28:23 puppet sshd[3582]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.42.1.174  user=john
+Dec 12 10:28:24 puppet sshd[3579]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.42.1.174  user=john
+Dec 12 10:28:24 puppet sshd[3577]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.42.1.174  user=john
+Dec 12 10:28:24 puppet sshd[3568]: Failed password for invalid user admin from 192.42.1.174 port 40682 ssh2
+Dec 12 10:28:24 puppet sshd[3572]: Failed password for invalid user admin from 192.42.1.174 port 40716 ssh2
+Dec 12 10:28:24 puppet sshd[3575]: Failed password for root from 192.42.1.174 port 40762 ssh2
+Dec 12 10:28:24 puppet sshd[3573]: Failed password for root from 192.42.1.174 port 40732 ssh2
+Dec 12 10:28:24 puppet sshd[3576]: Failed password for invalid user admin from 192.42.1.174 port 40752 ssh2
+Dec 12 10:28:24 puppet sshd[3569]: Failed password for invalid user admin from 192.42.1.174 port 40698 ssh2
+Dec 12 10:28:24 puppet sshd[3571]: Failed password for root from 192.42.1.174 port 40720 ssh2
+Dec 12 10:28:24 puppet sshd[3578]: Failed password for invalid user admin from 192.42.1.174 port 40778 ssh2
+Dec 12 10:28:24 puppet sshd[3574]: Failed password for invalid user admin from 192.42.1.174 port 40744 ssh2
+Dec 12 10:28:24 puppet sshd[3580]: Failed password for root from 192.42.1.174 port 40790 ssh2
+Dec 12 10:28:24 puppet sshd[3570]: Failed password for invalid user admin from 192.42.1.174 port 40710 ssh2
+Dec 12 10:28:25 puppet sshd[3575]: Received disconnect from 192.42.1.174 port 40762:11: Bye Bye [preauth]
+Dec 12 10:28:25 puppet sshd[3575]: Disconnected from authenticating user root 192.42.1.174 port 40762 [preauth]
+Dec 12 10:28:25 puppet sshd[3573]: Received disconnect from 192.42.1.174 port 40732:11: Bye Bye [preauth]
+Dec 12 10:28:25 puppet sshd[3573]: Disconnected from authenticating user root 192.42.1.174 port 40732 [preauth]
+Dec 12 10:28:25 puppet sshd[3580]: Connection closed by authenticating user root 192.42.1.174 port 40790 [preauth]
+Dec 12 10:28:25 puppet sshd[3581]: Failed password for john from 192.42.1.174 port 40794 ssh2
+Dec 12 10:28:25 puppet sshd[3598]: Accepted password for john from 192.42.1.174 port 40800 ssh2
+Dec 12 10:28:25 puppet sshd[3598]: pam_unix(sshd:session): session opened for user john(uid=1002) by (uid=0)
+Dec 12 10:28:25 puppet systemd-logind[688]: New session 3 of user john.
+Dec 12 10:28:25 puppet systemd: pam_unix(systemd-user:session): session opened for user john(uid=1002) by (uid=0)
+Dec 12 10:28:25 puppet sshd[3582]: Failed password for john from 192.42.1.174 port 40796 ssh2
+Dec 12 10:28:25 puppet sshd[3579]: Failed password for john from 192.42.1.174 port 40786 ssh2
+Dec 12 10:28:25 puppet sshd[3577]: Failed password for john from 192.42.1.174 port 40764 ssh2
+Dec 12 10:28:26 puppet sshd[3568]: Connection closed by invalid user admin 192.42.1.174 port 40682 [preauth]
+Dec 12 10:28:26 puppet sshd[3572]: Connection closed by invalid user admin 192.42.1.174 port 40716 [preauth]
+Dec 12 10:28:26 puppet sshd[3576]: Connection closed by invalid user admin 192.42.1.174 port 40752 [preauth]
+Dec 12 10:28:26 puppet sshd[3574]: Connection closed by invalid user admin 192.42.1.174 port 40744 [preauth]
+Dec 12 10:28:26 puppet sshd[3570]: Connection closed by invalid user admin 192.42.1.174 port 40710 [preauth]
+Dec 12 10:28:26 puppet sshd[3569]: Connection closed by invalid user admin 192.42.1.174 port 40698 [preauth]
+Dec 12 10:28:26 puppet sshd[3578]: Connection closed by invalid user admin 192.42.1.174 port 40778 [preauth]
+Dec 12 10:28:26 puppet sshd[3598]: pam_unix(sshd:session): session closed for user john
+Dec 12 10:28:26 puppet systemd-logind[688]: Session 3 logged out. Waiting for processes to exit.
+Dec 12 10:28:27 puppet sshd[3571]: Failed password for root from 192.42.1.174 port 40720 ssh2
+Dec 12 10:28:27 puppet sshd[3571]: Connection closed by authenticating user root 192.42.1.174 port 40720 [preauth]
+Dec 12 10:28:27 puppet sshd[3571]: PAM 1 more authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.42.1.174  user=root
+Dec 12 10:28:27 puppet systemd-logind[688]: Removed session 3.
+Dec 12 10:28:28 puppet sshd[3581]: Connection closed by authenticating user john 192.42.1.174 port 40794 [preauth]
+Dec 12 10:28:28 puppet sshd[3579]: Connection closed by authenticating user john 192.42.1.174 port 40786 [preauth]
+Dec 12 10:28:28 puppet sshd[3582]: Connection closed by authenticating user john 192.42.1.174 port 40796 [preauth]
+Dec 12 10:28:28 puppet sshd[3577]: Connection closed by authenticating user john 192.42.1.174 port 40764 [preauth]
+Dec 12 10:28:43 puppet sshd[912]: exited MaxStartups throttling after 00:00:21, 2 connections dropped
+Dec 12 10:28:44 puppet sshd[3711]: Accepted password for john from 192.42.1.174 port 36378 ssh2
+Dec 12 10:28:44 puppet sshd[3711]: pam_unix(sshd:session): session opened for user john(uid=1002) by (uid=0)
+Dec 12 10:28:44 puppet systemd-logind[688]: New session 5 of user john.
+Dec 12 10:28:44 puppet systemd: pam_unix(systemd-user:session): session opened for user john(uid=1002) by (uid=0)
+Dec 12 10:28:51 puppet dbus-daemon[672]: [system] Failed to activate service 'org.bluez': timed out (service_start_timeout=25000ms)
+Dec 12 10:29:49 puppet sudo:     john : TTY=pts/1 ; PWD=/root ; USER=root ; COMMAND=/bin/bash
+Dec 12 10:29:49 puppet sudo: pam_unix(sudo-i:session): session opened for user root(uid=0) by john(uid=1002)
+Dec 12 10:30:01 puppet CRON[4288]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 12 10:30:01 puppet CRON[4288]: pam_unix(cron:session): session closed for user root
+Dec 12 10:49:43 puppet sudo: pam_unix(sudo-i:session): session closed for user root
+Dec 12 10:49:43 puppet sshd[3711]: pam_unix(sshd:session): session closed for user john
+Dec 12 10:49:43 puppet systemd-logind[688]: Session 5 logged out. Waiting for processes to exit.
+Dec 12 10:49:43 puppet systemd-logind[688]: Removed session 5.
+Dec 12 10:49:53 puppet systemd: pam_unix(systemd-user:session): session closed for user john
+Dec 12 11:17:01 puppet CRON[5103]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 12 11:17:01 puppet CRON[5103]: pam_unix(cron:session): session closed for user root
+Dec 12 11:20:57 puppet sshd[5116]: Accepted publickey for aecid from 172.17.100.201 port 37724 ssh2: RSA SHA256:yxAJcMgl5WTSlj4ZPvj7TSgUbIlxQ1GHdtXeIcp0czs
+Dec 12 11:20:57 puppet sshd[5116]: pam_unix(sshd:session): session opened for user aecid(uid=1001) by (uid=0)
+Dec 12 11:20:57 puppet systemd-logind[688]: New session 9 of user aecid.
+Dec 12 11:20:57 puppet systemd: pam_unix(systemd-user:session): session opened for user aecid(uid=1001) by (uid=0)
+Dec 12 11:21:03 puppet sshd[5330]: Accepted publickey for aecid from 172.17.100.201 port 59310 ssh2: RSA SHA256:yxAJcMgl5WTSlj4ZPvj7TSgUbIlxQ1GHdtXeIcp0czs
+Dec 12 11:21:03 puppet sshd[5330]: pam_unix(sshd:session): session opened for user aecid(uid=1001) by (uid=0)
+Dec 12 11:21:03 puppet systemd-logind[688]: New session 11 of user aecid.
+Dec 12 11:21:03 puppet sudo:    aecid : PWD=/home/aecid ; USER=root ; COMMAND=/usr/bin/rsync --server --sender -lLogDtrze.LsfxCIvu . /home/john/.bash_history
+Dec 12 11:21:03 puppet sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1001)
+Dec 12 11:21:04 puppet sudo: pam_unix(sudo:session): session closed for user root
+Dec 12 11:21:04 puppet sshd[5376]: Received disconnect from 172.17.100.201 port 59310:11: disconnected by user
+Dec 12 11:21:04 puppet sshd[5376]: Disconnected from user aecid 172.17.100.201 port 59310
+Dec 12 11:21:04 puppet sshd[5330]: pam_unix(sshd:session): session closed for user aecid
+Dec 12 11:21:04 puppet systemd-logind[688]: Session 11 logged out. Waiting for processes to exit.
+Dec 12 11:21:04 puppet systemd-logind[688]: Removed session 11.
+Dec 12 11:21:05 puppet sshd[5379]: Accepted publickey for aecid from 172.17.100.201 port 59318 ssh2: RSA SHA256:yxAJcMgl5WTSlj4ZPvj7TSgUbIlxQ1GHdtXeIcp0czs
+Dec 12 11:21:05 puppet sshd[5379]: pam_unix(sshd:session): session opened for user aecid(uid=1001) by (uid=0)
+Dec 12 11:21:05 puppet systemd-logind[688]: New session 12 of user aecid.
+Dec 12 11:21:05 puppet sudo:    aecid : PWD=/home/aecid ; USER=root ; COMMAND=/usr/bin/rsync --server --sender -lLogDtrze.LsfxCIvu . /var/log
+Dec 12 11:21:05 puppet sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1001)

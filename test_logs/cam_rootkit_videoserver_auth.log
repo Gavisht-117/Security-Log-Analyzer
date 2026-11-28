@@ -1,0 +1,135 @@
+Jun 18 13:52:36 atb-videoserver-image-2025-06-18t13-40-32z sshd[1079]: Received disconnect from 10.110.0.254 port 44814:11: disconnected by user
+Jun 18 13:52:36 atb-videoserver-image-2025-06-18t13-40-32z systemd-logind[675]: Session 3 logged out. Waiting for processes to exit.
+Jun 18 13:52:36 atb-videoserver-image-2025-06-18t13-40-32z sshd[1079]: Disconnected from user debian 10.110.0.254 port 44814
+Jun 18 13:52:36 atb-videoserver-image-2025-06-18t13-40-32z sshd[1072]: pam_unix(sshd:session): session closed for user debian
+Jun 18 13:54:24 atb-videoserver-image-2025-06-18t13-40-32z sudo: pam_unix(sudo:session): session closed for user root
+Jun 18 13:54:25 atb-videoserver-image-2025-06-18t13-40-32z systemd-logind[675]: Power key pressed.
+Jun 18 13:54:25 atb-videoserver-image-2025-06-18t13-40-32z systemd-logind[675]: Powering Off...
+Jun 18 13:54:26 atb-videoserver-image-2025-06-18t13-40-32z systemd-logind[675]: System is powering down.
+Jun 18 13:54:26 atb-videoserver-image-2025-06-18t13-40-32z sshd[707]: pam_unix(sshd:session): session closed for user debian
+Jun 18 13:54:26 atb-videoserver-image-2025-06-18t13-40-32z sshd[707]: pam_systemd(sshd:session): Failed to release session: Interrupted system call
+Oct  1 11:18:08 videoserver chpasswd[528]: pam_unix(chpasswd:chauthtok): password changed for aecid
+Oct  1 11:18:08 videoserver sshd[569]: Server listening on 0.0.0.0 port 22.
+Oct  1 11:18:08 videoserver sshd[569]: Server listening on :: port 22.
+Oct  1 11:18:08 videoserver systemd-logind[556]: New seat seat0.
+Oct  1 11:18:08 videoserver systemd-logind[556]: Watching system buttons on /dev/input/event3 (Power Button)
+Oct  1 11:18:08 videoserver systemd-logind[556]: Watching system buttons on /dev/input/event5 (QEMU QEMU USB Keyboard)
+Oct  1 11:18:08 videoserver systemd-logind[556]: Watching system buttons on /dev/input/event0 (AT Translated Set 2 keyboard)
+Oct  1 11:18:09 videoserver sudo:     root : PWD=/usr/share/zoneminder/www ; USER=www-data ; COMMAND=/usr/bin/true
+Oct  1 11:18:09 videoserver sudo: pam_unix(sudo:session): session opened for user www-data(uid=33) by (uid=0)
+Oct  1 11:18:09 videoserver sudo: pam_unix(sudo:session): session closed for user www-data
+Oct  1 11:18:09 videoserver sudo:     root : PWD=/usr/share/zoneminder/www ; USER=www-data ; COMMAND=/usr/bin/zmdc.pl check
+Oct  1 11:18:09 videoserver sudo: pam_unix(sudo:session): session opened for user www-data(uid=33) by (uid=0)
+Oct  1 11:18:10 videoserver sudo: pam_unix(sudo:session): session closed for user www-data
+Oct  1 11:18:10 videoserver sudo:     root : PWD=/usr/share/zoneminder/www ; USER=www-data ; COMMAND=/usr/bin/zmdc.pl startup
+Oct  1 11:18:10 videoserver sudo: pam_unix(sudo:session): session opened for user www-data(uid=33) by (uid=0)
+Oct  1 11:18:11 videoserver sudo: pam_unix(sudo:session): session closed for user www-data
+Oct  1 11:18:11 videoserver sudo:     root : PWD=/usr/share/zoneminder/www ; USER=www-data ; COMMAND=/usr/bin/zmdc.pl start zmc -m 1
+Oct  1 11:18:11 videoserver sudo: pam_unix(sudo:session): session opened for user www-data(uid=33) by (uid=0)
+Oct  1 11:18:11 videoserver sudo: pam_unix(sudo:session): session closed for user www-data
+Oct  1 11:18:11 videoserver sudo:     root : PWD=/usr/share/zoneminder/www ; USER=www-data ; COMMAND=/usr/bin/zmdc.pl start zmfilter.pl --filter_id=1 --daemon
+Oct  1 11:18:11 videoserver sudo: pam_unix(sudo:session): session opened for user www-data(uid=33) by (uid=0)
+Oct  1 11:18:11 videoserver sudo: pam_unix(sudo:session): session closed for user www-data
+Oct  1 11:18:11 videoserver sudo:     root : PWD=/usr/share/zoneminder/www ; USER=www-data ; COMMAND=/usr/bin/zmdc.pl start zmfilter.pl --filter_id=2 --daemon
+Oct  1 11:18:11 videoserver sudo: pam_unix(sudo:session): session opened for user www-data(uid=33) by (uid=0)
+Oct  1 11:18:12 videoserver sudo: pam_unix(sudo:session): session closed for user www-data
+Oct  1 11:18:12 videoserver sudo:     root : PWD=/usr/share/zoneminder/www ; USER=www-data ; COMMAND=/usr/bin/zmdc.pl start zmwatch.pl
+Oct  1 11:18:12 videoserver sudo: pam_unix(sudo:session): session opened for user www-data(uid=33) by (uid=0)
+Oct  1 11:18:12 videoserver sudo: pam_unix(sudo:session): session closed for user www-data
+Oct  1 11:18:12 videoserver sudo:     root : PWD=/usr/share/zoneminder/www ; USER=www-data ; COMMAND=/usr/bin/zmdc.pl start zmupdate.pl -c
+Oct  1 11:18:12 videoserver sudo: pam_unix(sudo:session): session opened for user www-data(uid=33) by (uid=0)
+Oct  1 11:18:12 videoserver sudo: pam_unix(sudo:session): session closed for user www-data
+Oct  1 11:18:12 videoserver sudo:     root : PWD=/usr/share/zoneminder/www ; USER=www-data ; COMMAND=/usr/bin/zmdc.pl start zmstats.pl
+Oct  1 11:18:12 videoserver sudo: pam_unix(sudo:session): session opened for user www-data(uid=33) by (uid=0)
+Oct  1 11:18:12 videoserver sudo: pam_unix(sudo:session): session closed for user www-data
+Oct  1 11:21:55 videoserver sshd[2725]: Accepted publickey for aecid from 172.17.100.201 port 45694 ssh2: RSA SHA256:yxAJcMgl5WTSlj4ZPvj7TSgUbIlxQ1GHdtXeIcp0czs
+Oct  1 11:21:55 videoserver sshd[2725]: pam_unix(sshd:session): session opened for user aecid(uid=1001) by (uid=0)
+Oct  1 11:21:55 videoserver systemd-logind[556]: New session 1 of user aecid.
+Oct  1 11:21:55 videoserver systemd: pam_unix(systemd-user:session): session opened for user aecid(uid=1001) by (uid=0)
+Oct  1 11:21:56 videoserver sudo:    aecid : TTY=pts/0 ; PWD=/home/aecid ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-zzaasluowczrniooxcbwsehqzotgyjmp ; /usr/bin/python3 /home/aecid/.ansible/tmp/ansible-tmp-1759317715.7458117-518466-207531722211090/AnsiballZ_command.py
+Oct  1 11:21:56 videoserver sudo: pam_unix(sudo:session): session opened for user root(uid=0) by aecid(uid=1001)
+Oct  1 11:21:56 videoserver sudo: pam_unix(sudo:session): session closed for user root
+Oct  1 11:22:57 videoserver sshd[2753]: Received disconnect from 172.17.100.201 port 45694:11: disconnected by user
+Oct  1 11:22:57 videoserver sshd[2753]: Disconnected from user aecid 172.17.100.201 port 45694
+Oct  1 11:22:57 videoserver sshd[2725]: pam_unix(sshd:session): session closed for user aecid
+Oct  1 11:22:57 videoserver systemd-logind[556]: Session 1 logged out. Waiting for processes to exit.
+Oct  1 11:22:57 videoserver systemd-logind[556]: Removed session 1.
+Oct  1 11:23:07 videoserver systemd: pam_unix(systemd-user:session): session closed for user aecid
+Oct  1 11:30:01 videoserver CRON[2846]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Oct  1 11:30:01 videoserver CRON[2846]: pam_unix(cron:session): session closed for user root
+Oct  1 11:32:01 videoserver CRON[2872]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Oct  1 11:32:01 videoserver CRON[2872]: pam_unix(cron:session): session closed for user root
+Oct  1 11:33:01 videoserver sshd[2880]: Accepted publickey for root from 192.42.1.174 port 45636 ssh2: RSA SHA256:VbW9KNEmQ5+AUYJxP2VWEd9r7VCYtZlER7DNatecaRA
+Oct  1 11:33:01 videoserver sshd[2880]: pam_unix(sshd:session): session opened for user root(uid=0) by (uid=0)
+Oct  1 11:33:01 videoserver systemd-logind[556]: New session 5 of user root.
+Oct  1 11:33:01 videoserver systemd: pam_unix(systemd-user:session): session opened for user root(uid=0) by (uid=0)
+Oct  1 11:39:01 videoserver CRON[3016]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Oct  1 11:39:01 videoserver CRON[3016]: pam_unix(cron:session): session closed for user root
+Oct  1 11:39:41 videoserver sudo:     root : PWD=/usr/share/zoneminder/www ; USER=www-data ; COMMAND=/usr/bin/true
+Oct  1 11:39:41 videoserver sudo: pam_unix(sudo:session): session opened for user www-data(uid=33) by (uid=0)
+Oct  1 11:39:41 videoserver sudo: pam_unix(sudo:session): session closed for user www-data
+Oct  1 11:39:41 videoserver sudo:     root : PWD=/usr/share/zoneminder/www ; USER=www-data ; COMMAND=/usr/bin/zmdc.pl check
+Oct  1 11:39:41 videoserver sudo: pam_unix(sudo:session): session opened for user www-data(uid=33) by (uid=0)
+Oct  1 11:39:41 videoserver sudo: pam_unix(sudo:session): session closed for user www-data
+Oct  1 11:39:41 videoserver sudo:     root : PWD=/usr/share/zoneminder/www ; USER=www-data ; COMMAND=/usr/bin/zmdc.pl shutdown
+Oct  1 11:39:41 videoserver sudo: pam_unix(sudo:session): session opened for user www-data(uid=33) by (uid=0)
+Oct  1 11:39:41 videoserver sudo: pam_unix(sudo:session): session closed for user www-data
+Oct  1 11:39:41 videoserver sudo:     root : PWD=/ ; USER=root ; GROUP=fax ; COMMAND=/usr/bin/bash -c /usr/bin/zmcontroller &
+Oct  1 11:39:41 videoserver sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=0)
+Oct  1 11:39:41 videoserver sudo: pam_unix(sudo:session): session closed for user root
+Oct  1 11:39:41 videoserver sudo:     root : PWD=/usr/share/zoneminder/www ; USER=www-data ; COMMAND=/usr/bin/true
+Oct  1 11:39:41 videoserver sudo: pam_unix(sudo:session): session opened for user www-data(uid=33) by (uid=0)
+Oct  1 11:39:41 videoserver sudo: pam_unix(sudo:session): session closed for user www-data
+Oct  1 11:39:41 videoserver sudo:     root : PWD=/usr/share/zoneminder/www ; USER=www-data ; COMMAND=/usr/bin/zmdc.pl check
+Oct  1 11:39:41 videoserver sudo: pam_unix(sudo:session): session opened for user www-data(uid=33) by (uid=0)
+Oct  1 11:39:41 videoserver sudo: pam_unix(sudo:session): session closed for user www-data
+Oct  1 11:39:41 videoserver sudo:     root : PWD=/usr/share/zoneminder/www ; USER=www-data ; COMMAND=/usr/bin/zmdc.pl startup
+Oct  1 11:39:41 videoserver sudo: pam_unix(sudo:session): session opened for user www-data(uid=33) by (uid=0)
+Oct  1 11:39:43 videoserver sudo: pam_unix(sudo:session): session closed for user www-data
+Oct  1 11:39:43 videoserver sudo:     root : PWD=/usr/share/zoneminder/www ; USER=www-data ; COMMAND=/usr/bin/zmdc.pl start zmc -m 1
+Oct  1 11:39:43 videoserver sudo: pam_unix(sudo:session): session opened for user www-data(uid=33) by (uid=0)
+Oct  1 11:39:43 videoserver sudo: pam_unix(sudo:session): session closed for user www-data
+Oct  1 11:39:43 videoserver sudo:     root : PWD=/usr/share/zoneminder/www ; USER=www-data ; COMMAND=/usr/bin/zmdc.pl start zmfilter.pl --filter_id=1 --daemon
+Oct  1 11:39:43 videoserver sudo: pam_unix(sudo:session): session opened for user www-data(uid=33) by (uid=0)
+Oct  1 11:39:43 videoserver sudo: pam_unix(sudo:session): session closed for user www-data
+Oct  1 11:39:43 videoserver sudo:     root : PWD=/usr/share/zoneminder/www ; USER=www-data ; COMMAND=/usr/bin/zmdc.pl start zmfilter.pl --filter_id=2 --daemon
+Oct  1 11:39:43 videoserver sudo: pam_unix(sudo:session): session opened for user www-data(uid=33) by (uid=0)
+Oct  1 11:39:43 videoserver sudo: pam_unix(sudo:session): session closed for user www-data
+Oct  1 11:39:43 videoserver sudo:     root : PWD=/usr/share/zoneminder/www ; USER=www-data ; COMMAND=/usr/bin/zmdc.pl start zmwatch.pl
+Oct  1 11:39:43 videoserver sudo: pam_unix(sudo:session): session opened for user www-data(uid=33) by (uid=0)
+Oct  1 11:39:44 videoserver sudo: pam_unix(sudo:session): session closed for user www-data
+Oct  1 11:39:44 videoserver sudo:     root : PWD=/usr/share/zoneminder/www ; USER=www-data ; COMMAND=/usr/bin/zmdc.pl start zmupdate.pl -c
+Oct  1 11:39:44 videoserver sudo: pam_unix(sudo:session): session opened for user www-data(uid=33) by (uid=0)
+Oct  1 11:39:44 videoserver sudo: pam_unix(sudo:session): session closed for user www-data
+Oct  1 11:39:44 videoserver sudo:     root : PWD=/usr/share/zoneminder/www ; USER=www-data ; COMMAND=/usr/bin/zmdc.pl start zmstats.pl
+Oct  1 11:39:44 videoserver sudo: pam_unix(sudo:session): session opened for user www-data(uid=33) by (uid=0)
+Oct  1 11:39:44 videoserver sudo: pam_unix(sudo:session): session closed for user www-data
+Oct  1 11:45:01 videoserver CRON[3184]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Oct  1 11:45:01 videoserver CRON[3184]: pam_unix(cron:session): session closed for user root
+Oct  1 11:45:33 videoserver sshd[2880]: pam_unix(sshd:session): session closed for user root
+Oct  1 11:45:33 videoserver systemd-logind[556]: Session 5 logged out. Waiting for processes to exit.
+Oct  1 11:45:33 videoserver systemd-logind[556]: Removed session 5.
+Oct  1 11:45:43 videoserver systemd: pam_unix(systemd-user:session): session closed for user root
+Oct  1 11:48:01 videoserver CRON[3209]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Oct  1 11:48:01 videoserver CRON[3209]: pam_unix(cron:session): session closed for user root
+Oct  1 12:00:01 videoserver CRON[3312]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Oct  1 12:00:01 videoserver CRON[3313]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Oct  1 12:00:01 videoserver CRON[3313]: pam_unix(cron:session): session closed for user root
+Oct  1 12:00:01 videoserver CRON[3312]: pam_unix(cron:session): session closed for user root
+Oct  1 12:09:01 videoserver CRON[3445]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Oct  1 12:09:01 videoserver CRON[3445]: pam_unix(cron:session): session closed for user root
+Oct  1 12:09:40 videoserver sshd[3447]: Accepted publickey for aecid from 172.17.100.201 port 38790 ssh2: RSA SHA256:yxAJcMgl5WTSlj4ZPvj7TSgUbIlxQ1GHdtXeIcp0czs
+Oct  1 12:09:40 videoserver sshd[3447]: pam_unix(sshd:session): session opened for user aecid(uid=1001) by (uid=0)
+Oct  1 12:09:40 videoserver systemd-logind[556]: New session 13 of user aecid.
+Oct  1 12:09:40 videoserver systemd: pam_unix(systemd-user:session): session opened for user aecid(uid=1001) by (uid=0)
+Oct  1 12:09:40 videoserver sudo:    aecid : PWD=/home/aecid ; USER=root ; COMMAND=/usr/bin/rsync --server --sender -lLogDtrze.LsfxCIvu . /var/www/default/log/
+Oct  1 12:09:40 videoserver sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1001)
+Oct  1 12:09:41 videoserver sudo: pam_unix(sudo:session): session closed for user root
+Oct  1 12:09:41 videoserver sshd[3447]: pam_unix(sshd:session): session closed for user aecid
+Oct  1 12:09:41 videoserver systemd-logind[556]: Session 13 logged out. Waiting for processes to exit.
+Oct  1 12:09:41 videoserver systemd-logind[556]: Removed session 13.
+Oct  1 12:09:41 videoserver sshd[3479]: Accepted publickey for aecid from 172.17.100.201 port 38800 ssh2: RSA SHA256:yxAJcMgl5WTSlj4ZPvj7TSgUbIlxQ1GHdtXeIcp0czs
+Oct  1 12:09:41 videoserver sshd[3479]: pam_unix(sshd:session): session opened for user aecid(uid=1001) by (uid=0)
+Oct  1 12:09:41 videoserver systemd-logind[556]: New session 15 of user aecid.
+Oct  1 12:09:42 videoserver sudo:    aecid : PWD=/home/aecid ; USER=root ; COMMAND=/usr/bin/rsync --server --sender -lLogDtrze.LsfxCIvu . /var/log
+Oct  1 12:09:42 videoserver sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1001)

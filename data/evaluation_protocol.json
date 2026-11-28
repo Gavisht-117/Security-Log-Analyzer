@@ -1,0 +1,64 @@
+{
+  "version": "multilog-rf-v2",
+  "created_utc": "2026-10-26T08:40:26.735403+00:00",
+  "label_policy": "Use publisher per-event labels. AIT/Kyoushi implicit background only inside annotated auth files; original unlabeled Linux events remain unscored by evaluation, never relabeled benign.",
+  "apache_split": "Retain deterministic feature-group partition within original Kyoushi Scenario 1; report same-capture limitation.",
+  "linux_capture_split": {
+    "train": [
+      "kyoushi_scenario1",
+      "ait_fox",
+      "ait_harrison",
+      "ait_russellmitchell",
+      "ait_santos",
+      "ait_shaw",
+      "ainception_a_a",
+      "ainception_a_b",
+      "ainception_a_c",
+      "cam_1_pwnkit_localaccount",
+      "cam_2_cron",
+      "cam_3_ssh_apt",
+      "cam_4"
+    ],
+    "validation": [
+      "ait_wardbeck",
+      "ainception_b_a",
+      "ainception_e_a",
+      "cam_1_sudo_pam",
+      "cam_3_ssh_puppet"
+    ],
+    "test": [
+      "ait_wheeler",
+      "ait_wilson",
+      "ainception_f_a",
+      "cam_1_validaccount_sshkey",
+      "cam_3_vnc_healthcheck",
+      "cam_7"
+    ]
+  },
+  "ainception_selection": "All publisher-labeled auth/syslog records from videoserver in the six SL700 variants. Verify against raw archive member using timestamp, process, pid and whitespace-trimmed message. Keep events on capture attack date, derived from AttackMate metadata, to exclude stale VM snapshot logs.",
+  "tuning": "Select only on validation macro family F1. Candidate RF: 160 trees; max_depth 14 or unlimited; min_samples_leaf 1 or 2; class weighting none or sqrt. Per-family cutoffs from fixed grid. Never select using test results.",
+  "threshold_grid": [
+    0.01,
+    0.025,
+    0.05,
+    0.1,
+    0.2,
+    0.35,
+    0.5,
+    0.65,
+    0.8,
+    0.9,
+    0.95,
+    0.98,
+    0.99
+  ],
+  "scope": "One binary RandomForestClassifier; separate family thresholds are postprocessing, not extra models.",
+  "limits": [
+    "Publisher labels are references, not guaranteed human-verified truth.",
+    "Capture variants share attack/testbed lineage.",
+    "No arbitrary line-count threshold establishes sufficient attack diversity."
+  ],
+  "cam_reference_policy": "Positive: unique exact raw-line match to a publisher-filtered manifestation step with nonempty published technique metadata. Negative: non-attacker raw events in the 30 minutes before first AttackMate attack step, ending five seconds before it (controlled idle reference). Other events unknown. Capture holdout by scenario/variant.",
+  "ainception_syslog_policy": "Retain as a separate diagnostic set, excluded from fitting and primary model selection/evaluation because routine monitoring/sleep-step labels are not reliable per-event attack evidence.",
+  "test_history": "Preliminary AInception holdout scores were inspected during source-quality audit. New CAM test captures have not been used for fitting or selection."
+}

@@ -1,0 +1,21 @@
+SECURITY LOG ANALYZER - START HERE
+
+Results and explanation: REPORT.md (the full write-up is ML_Project_Report.pdf, shared separately).
+
+OPTION 1 - Google Colab (nothing to install)
+  1. Open colab.research.google.com > File > Upload notebook > notebooks/Hybrid_Analyzer.ipynb
+  2. Runtime type: CPU. Run the first cell and upload Hybrid_Analyzer_Package.zip when asked.
+  3. Run the remaining cells in order (about 5-10 minutes).
+
+OPTION 2 - Website on a Windows PC (needs Python 3.11+ and internet the first time)
+  1. Unzip Hybrid_Analyzer_Package.zip, open the ml-hybrid folder.
+  2. Double-click Run_ML_Demo.cmd.
+     First start installs the libraries and trains the models (about 5-10 minutes), then opens
+     http://127.0.0.1:8766 in the browser. Later starts take seconds.
+
+OPTION 3 - Command line (any OS with Python 3.11+)
+  python -m pip install -r requirements.txt
+  python train.py && python train_hybrid.py
+  python analyze.py samples/access.log samples/auth.log --all
+  python serve.py
+  python -m unittest discover -s tests -p "test_*.py"
